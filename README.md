@@ -1,6 +1,6 @@
 # eververb
 
-The catalog of Claude Code plugins by BackTrack PBC. Each plugin lives in its own repository, and this catalog lists where.
+The catalog of Claude Code plugins by BackTrack PBC (Claude Code calls a catalog a marketplace). Each plugin lives in its own repository, and this catalog lists where.
 
 ## Plugins
 
@@ -22,4 +22,8 @@ In a Claude Code session:
 
 ## Updates
 
-Claude Code updates a plugin from this catalog by itself only when auto-update is on for eververb. everjobs asks you once to turn it on. You can also turn it on in `/plugin`, on the Marketplaces tab.
+Claude Code gets a new version of a plugin from this catalog by itself only when auto-update is on for eververb. everjobs asks you to turn it on after its first report. You can also turn it on in `/plugin`, on the Marketplaces tab.
+
+## Releases
+
+Each plugin entry pins one commit of its repository in `sha`, so a merge to a plugin's `main` is not a release. To release, open a pull request here that moves the pin to a tested commit. To roll back, revert that pull request. To test a commit before you move the pin, install the plugin from its own repository's dev catalog (for everjobs, `everjobs-dev`).
