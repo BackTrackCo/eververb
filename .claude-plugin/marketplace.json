@@ -8,7 +8,8 @@
       "name": "everjobs",
       "source": {
         "source": "github",
-        "repo": "BackTrackCo/everjobs"
+        "repo": "BackTrackCo/everjobs",
+        "sha": "56e5a845ce4d94867ab22c0ca9963989211ccca4"
       },
       "description": "Job Search: find, rank and apply to jobs, with your yes on each application.",
       "author": {
