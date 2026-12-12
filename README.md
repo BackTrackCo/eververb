@@ -22,7 +22,7 @@ In a Claude Code session:
 
 ## Updates
 
-Claude Code gets a new version of a plugin from this catalog by itself only when auto-update is on for eververb. everjobs asks you to turn it on after its first report. You can also turn it on in `/plugin`, on the Marketplaces tab.
+Claude Code gets a new version of a plugin from this catalog by itself only when auto-update is on for eververb. everjobs asks you one time, after its first report. If you answer no, it does not ask again. You can turn auto-update on or off at any time in `/plugin`, on the Marketplaces tab, under eververb.
 
 ## Releases
 
